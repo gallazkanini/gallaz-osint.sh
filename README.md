@@ -1,0 +1,1 @@
+# gallaz-osint.sh
